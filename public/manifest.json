@@ -1,0 +1,18 @@
+{
+  "name": "Coconomics Portfolio Manager",
+  "short_name": "Coconomics",
+  "description": "Professional portfolio management with Markowitz optimization",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#06b6d4",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
